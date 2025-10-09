@@ -1,0 +1,24 @@
+# TODO List for FullStack Store Rating App
+
+- [x] Set up project structure: Create backend/ and frontend/ folders
+- [x] Backend setup: Initialize npm, install dependencies (express, pg, bcryptjs, jsonwebtoken, cors, dotenv)
+- [x] Database schema: Create schema.sql with Users, Stores, Ratings tables
+- [x] Backend models: Define User, Store, Rating models
+- [x] Authentication: Implement register, login, JWT middleware for roles
+- [x] Admin routes: Add users/stores, dashboard, listings with filters/sorting
+- [x] Normal user routes: Signup, login, view stores, submit/modify ratings
+- [x] Store owner routes: Login, view ratings for their store
+- [x] Frontend setup: Create React app, install axios, react-router-dom
+- [x] Set up routing in App.js for Login, Signup, Dashboards, StoreList
+- [x] Create components folder
+- [x] Build Login component with form validations
+- [x] Build Signup component with form validations
+- [x] Build ProtectedRoute for role-based access
+- [ ] Build AdminDashboard: totals, user/store listings with filters/sorting
+- [ ] Build UserDashboard: store list with search, rating submission/modification
+- [x] Build StoreOwnerDashboard: ratings list, average rating
+- [ ] Build StoreList and RatingForm components
+- [x] Integrate axios for API calls (auth, fetch data, submit ratings)
+- [x] Add search (name/address) and sorting on listings
+- [x] Implement logout functionality
+- [ ] Test end-to-end: signup, login, dashboards, ratings

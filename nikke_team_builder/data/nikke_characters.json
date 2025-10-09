@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Ade",
+    "rarity": "SSR",
+    "class": "Attacker",
+    "weapon": "AR",
+    "element": "Wind",
+    "burst_type": "III",
+    "manufacturer": "Elysion",
+    "stats": {
+      "hp": 12345,
+      "atk": 6789,
+      "def": 2345,
+      "impact": 876,
+      "crit_rate": 0.05,
+      "crit_dmg": 1.5,
+      "pen_ratio": 0.1,
+      "charge_efficiency": 1.0,
+      "charge_time": 10.0,
+      "max_ammo": 30,
+      "reload_time": 2.0
+    },
+    "skills": [
+      {
+        "name": "Skill 1",
+        "type": "Active",
+        "description": "Some description"
+      }
+    ],
+    "skill_investments": [
+      "Investment 1"
+    ]
+  }
+]
